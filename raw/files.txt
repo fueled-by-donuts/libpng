@@ -1,0 +1,2 @@
+200 small images, 256698 files written, 24048 different hashes, 0 differ
+6 big images, 1062 files written, 745 different hashes, 0 differ

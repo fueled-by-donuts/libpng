@@ -1,0 +1,23 @@
+== sanitizers
+san nehalem: 426855 files, reports: 0
+IDENTICAL
+san x86-64: 426855 files, reports: 0
+IDENTICAL
+== make check
+== 32 bit
+base: exit 0 warnings 0
+# TOTAL: 36 # PASS:  36 # FAIL:  0 
+new: exit 0 warnings 0
+# TOTAL: 36 # PASS:  36 # FAIL:  0 
+00026190 T png_write_filter_row_sse2
+== so/m32-new.so 
+widths: 2592000 rows, 0 differ; filter chosen none 565434 sub 612564 up 529752 avg 308927 paeth 575323
+widths: 2592000 rows, 0 differ; filter chosen none 569452 sub 611435 up 527308 avg 310105 paeth 573700
+ties: 3000000 rows, 0 differ; filter chosen none 1123741 sub 490922 up 810899 avg 226555 paeth 347883
+paeth: 24576 rows, 0 differ; filter chosen none 5986 sub 2722 up 1401 avg 1427 paeth 13040
+large: 20000 rows, 0 differ; filter chosen none 4968 sub 6608 up 1895 avg 2313 paeth 4216
+real: 256000 rows, 0 differ; filter chosen none 17083 sub 42067 up 44328 avg 56374 paeth 96148
+size_t 4 bytes, rows to 33554471 bytes: 576 rows, 0 differ
+426855
+IDENTICAL
+== row timing

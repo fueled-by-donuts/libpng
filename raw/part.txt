@@ -1,0 +1,3 @@
+img/kodim23.png 60: function 12881.55 -> 1008.45, 12.73x (rounds 12.50-12.97); whole write in ms 30.14 -> 23.82, 1.26x (rounds 1.25-1.27); same bytes
+img/kodim08.png 60: function 11579.15 -> 1104.55, 10.44x (rounds 9.77-11.03); whole write in ms 26.40 -> 20.96, 1.26x (rounds 1.19-1.29); same bytes
+img/aldrin-1600.png 15: function 22198.35 -> 1688.60, 13.13x (rounds 12.76-13.37); whole write in ms 173.15 -> 140.38, 1.23x (rounds 1.21-1.25); same bytes

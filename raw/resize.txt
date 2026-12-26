@@ -1,0 +1,4 @@
+kodim23.png -> 400px png: 26.05 ms -> 23.27 ms, 1.12x (rounds 1.09-1.13), same bytes
+kodim08.png -> 768px png: 71.33 ms -> 63.76 ms, 1.12x (rounds 1.11-1.24), same bytes
+aldrin-1600.png -> 1200px png: 262.02 ms -> 233.31 ms, 1.13x (rounds 1.09-1.24), same bytes
+aldrin-1600.jpg -> 400px png: 38.63 ms -> 36.90 ms, 1.05x (rounds 1.03-1.10), same bytes
